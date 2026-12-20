@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Money Tracker",
+  "description": "Track your weekly pocket money balance, today's expenses, and top spending category with automatic localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
